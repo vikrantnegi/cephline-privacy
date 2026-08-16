@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cephline — Privacy Policy</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #14181d;
+    --muted: #5a6472;
+    --rule: #dfe4ea;
+    --accent: #14508f;
+    --card-bg: #f2f7fc;
+    --card-rule: #bcd6ef;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101418;
+      --fg: #e8edf2;
+      --muted: #9aa5b3;
+      --rule: #262d35;
+      --accent: #7fb4ee;
+      --card-bg: #14202e;
+      --card-rule: #23415e;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 2.5rem 1.25rem 5rem;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 44rem; margin: 0 auto; }
+  h1 { font-size: 1.85rem; line-height: 1.2; margin: 0 0 .4rem; letter-spacing: -0.02em; }
+  h2 {
+    font-size: 1.1rem; margin: 2.5rem 0 .6rem; letter-spacing: -0.01em;
+    padding-top: 1.4rem; border-top: 1px solid var(--rule);
+  }
+  .dates { color: var(--muted); font-size: .9rem; margin: 0 0 2rem; }
+  .card {
+    background: var(--card-bg); border: 1px solid var(--card-rule);
+    border-radius: 10px; padding: 1.1rem 1.25rem; margin: 0 0 1rem;
+  }
+  .card p { margin: 0; }
+  .card strong { color: var(--accent); }
+  ul { padding-left: 1.25rem; }
+  li { margin: .35rem 0; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: .875em; background: var(--card-bg);
+    border: 1px solid var(--card-rule); border-radius: 4px; padding: .1em .35em;
+  }
+  a { color: var(--accent); }
+  footer {
+    margin-top: 3rem; padding-top: 1.4rem; border-top: 1px solid var(--rule);
+    color: var(--muted); font-size: .9rem;
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <h1>Cephline — Privacy Policy</h1>
+  <p class="dates">Effective 17 August 2026 · Last updated 17 August 2026</p>
+
+  <div class="card">
+    <p><strong>Cephline collects nothing.</strong> It has no accounts, no analytics, no
+    advertising, and no server. The X-ray image you open and every landmark you place stay
+    on your device, and are not transmitted anywhere.</p>
+  </div>
+
+  <p>Cephline is an Android app for cephalometric tracing: you open a lateral X-ray image,
+  mark anatomical landmark points on it, and the app computes measurements from the geometry
+  between those points. This policy explains how it handles your information. It applies to
+  the Cephline app published under the package name <code>com.vikrantnegi.cephline</code>.</p>
+
+  <h2>Information collected</h2>
+
+  <p><strong>None.</strong> Cephline does not collect, store on a server, sell, share, or
+  otherwise transmit any personal information. Specifically, it does not collect:</p>
+  <ul>
+    <li>Names, email addresses, phone numbers, or any other contact details</li>
+    <li>Accounts or login credentials — there are none to create</li>
+    <li>Location data</li>
+    <li>Device identifiers, advertising IDs, or usage analytics</li>
+    <li>Crash reports or diagnostic telemetry</li>
+    <li>Payment information — the app is free and contains no purchases</li>
+  </ul>
+
+  <h2>Images you open</h2>
+
+  <p>To trace an X-ray, you select an image using your device's own system photo picker.
+  Cephline receives only the single image you choose; it has no access to the rest of your
+  photo library, and it does not request storage permissions.</p>
+
+  <p>That image, and the landmark positions and measurements derived from it, exist only in
+  the app's memory while you are using it. Cephline writes no files, keeps no database, and
+  has no offline storage: closing the app discards the image and the tracing. Nothing is
+  uploaded, backed up, or synchronised.</p>
+
+  <div class="card">
+    <p>An X-ray image may itself contain personal or health information — a name, an ID, or a
+    date burned into the image. Cephline never transmits that image, but it also cannot
+    control what you do with it elsewhere. If you are tracing someone else's X-ray, handling
+    that image responsibly, and with any consent your jurisdiction requires, remains your
+    responsibility.</p>
+  </div>
+
+  <h2>Network access</h2>
+
+  <p>Cephline makes no network requests. It contains no code that contacts a server, and no
+  third-party SDK that could do so on its behalf. There is no analytics library, no
+  advertising library, no crash reporter, and no cloud sync.</p>
+
+  <h2>Permissions</h2>
+
+  <p>Cephline requests <strong>no runtime permissions</strong> — you will never see a
+  permission prompt. Google Play will nonetheless list three permissions, all of which are
+  declared automatically by the open-source frameworks the app is built on rather than by
+  Cephline itself, and none of which the app uses:</p>
+
+  <ul>
+    <li><code>INTERNET</code> — declared by the application framework. Cephline makes no
+      network requests, as described above.</li>
+    <li><code>SYSTEM_ALERT_WINDOW</code> ("Display over other apps") — declared by the
+      framework for its developer tools. Cephline draws nothing over other apps.</li>
+    <li><code>VIBRATE</code> — declared by the framework. Cephline does not use haptics.</li>
+  </ul>
+
+  <p>Work to remove these unused declarations from released builds is in progress. The four
+  sensitive permissions a camera- or gallery-based app might otherwise request — camera,
+  microphone, and reading or writing external storage — are explicitly blocked by Cephline
+  and cannot be requested.</p>
+
+  <h2>Children</h2>
+
+  <p>Cephline is a professional tool intended for orthodontic students and practitioners. It
+  is not directed at children, and because it collects no information at all, it collects
+  none from children.</p>
+
+  <h2>Your rights</h2>
+
+  <p>Data-protection laws — including India's Digital Personal Data Protection Act, 2023 and
+  the EU General Data Protection Regulation — give you rights to access, correct, and delete
+  personal data held about you. Cephline holds no personal data about you, so there is
+  nothing to access, correct, export, or delete, and no account to close. You are welcome to
+  contact us to confirm this.</p>
+
+  <h2>Changes to this policy</h2>
+
+  <p>If Cephline's behaviour ever changes in a way that affects your privacy, this policy
+  will be updated before that change is released, and the "Last updated" date above will
+  change. Because the app has no network access, it cannot notify you; please check this page
+  if you want to be sure.</p>
+
+  <h2>Contact</h2>
+
+  <p>Questions about this policy or about Cephline's handling of information:
+  <a href="mailto:vikrantnegi007@gmail.com">vikrantnegi007@gmail.com</a></p>
+
+  <p>Cephline is developed by Vikrant Negi, an individual developer based in India.</p>
+
+  <footer>
+    Cephline — a free cephalometric tracing app for Android.
+  </footer>
+
+</main>
+</body>
+</html>
